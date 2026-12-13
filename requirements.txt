@@ -1,0 +1,9 @@
+# Tested with Python 3.9
+pandas
+numpy
+statsmodels
+linearmodels
+matplotlib
+jupyter
+polars==0.20.31
+did_multiplegt_dyn==0.0.9

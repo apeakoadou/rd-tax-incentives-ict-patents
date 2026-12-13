@@ -1,0 +1,11 @@
+specification,effect_1,se,ci_low,ci_high,significant_5pct
+Preferred (full controls),-0.260,0.115,-0.486,-0.034,Yes
+No controls,-0.271,0.120,-0.507,-0.035,Yes
+BERD only,-0.271,0.120,-0.507,-0.035,Yes
+Broadband and GDP only,-0.260,0.115,-0.486,-0.034,Yes
+ICT share outcome,-0.032,0.022,-0.076,0.012,No
+Excl. smallest patent economies,-0.188,0.217,-0.613,0.237,No
+Excl. USA,-0.258,0.119,-0.491,-0.024,Yes
+Excl. JPN,-0.286,0.120,-0.521,-0.051,Yes
+Excl. GBR,-0.235,0.119,-0.467,-0.002,Yes
+Excl. FRA,-0.221,0.116,-0.448,0.007,Borderline
